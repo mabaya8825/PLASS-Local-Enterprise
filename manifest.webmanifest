@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "PLASS Local Enterprise",
+  "short_name": "Local Enterprise",
+  "description": "Community entrepreneurship and local ownership simulation",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f1",
+  "theme_color": "#335749",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
